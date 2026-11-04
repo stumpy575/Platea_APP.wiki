@@ -23,7 +23,7 @@ alineada con su propósito tecnológico y cultural:
 Se ha diseñado un logotipo que representa
 la temática cinematográfica de la aplicación.
 
-![Logotipo](URL_O_RUTA_DE_LA_IMAGEN)
+![Logotipo](https://github.com/stumpy575/Platea_APP/blob/dev/docs/identidad-visual/branding.png)
 
 ## 3. Paleta de colores
 
